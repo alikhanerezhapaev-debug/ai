@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodDash — Beautiful food delivered to your door</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <a href="#" class="logo">
+          <span class="logo__icon">🍔</span>
+          <span class="logo__text">FoodDash</span>
+        </a>
+
+        <nav class="nav" id="nav">
+          <ul class="nav__list">
+            <li><a href="#" class="nav__link">Home</a></li>
+            <li><a href="#" class="nav__link">Menu</a></li>
+            <li><a href="#" class="nav__link">About</a></li>
+            <li><a href="#" class="nav__link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="navbar__actions">
+          <a href="#" class="btn btn--outline">Sign In</a>
+          <a href="#" class="btn btn--primary">Sign Up</a>
+        </div>
+
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <main>
+      <section class="hero">
+        <div class="container hero__inner">
+          <!-- Left content -->
+          <div class="hero__content">
+            <h1 class="hero__title">
+              Beautiful food &amp; takeaway,
+              <span class="hero__accent">delivered</span>
+              to your door.
+            </h1>
+
+            <p class="hero__desc">
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry. Lorem Ipsum has been the industry's standard dummy text
+              ever since the 1500s.
+            </p>
+
+            <a
+              href="#"
+              class="btn btn--primary btn--lg hero__cta"
+              id="orderBtn"
+            >
+              Place an Order
+            </a>
+
+            <!-- Trustpilot -->
+            <div class="trustpilot">
+              <div class="trustpilot__logo">
+                <span class="trustpilot__star">★</span>
+                <span class="trustpilot__brand">Trustpilot</span>
+              </div>
+              <p class="trustpilot__text">
+                <span class="trustpilot__rating">4.8 out of 5</span>
+                based on 2000+ reviews
+              </p>
+            </div>
+          </div>
+
+          <!-- Right image block -->
+          <div class="hero__media">
+            <!-- Decorative background shape -->
+            <div class="hero__shape"></div>
+
+            <!-- Main food photo card -->
+            <div class="hero__card">
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
+                alt="Delicious burger with fries"
+                class="hero__img"
+              />
+            </div>
+
+            <!-- Floating app badges -->
+            <div class="badge badge--google" aria-label="Google Play">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Google_%22G%22_logo.svg/768px-Google_%22G%22_logo.svg.png"
+                alt="Google"
+              />
+            </div>
+
+            <div class="badge badge--phone" aria-label="App on phone">
+              <div class="phone-mockup">
+                <div class="phone-screen">
+                  <div class="phone-app-icon">🛵</div>
+                  <div class="phone-text">Order Now</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="badge badge--apple" aria-label="Apple App Store">
+              <svg
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                width="22"
+                height="22"
+              >
+                <path
+                  d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"
+                />
+              </svg>
+            </div>
+
+            <!-- Decorative dots -->
+            <div class="dots dots--1"></div>
+            <div class="dots dots--2"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== ORDER MODAL ===== -->
+    <div
+      class="modal"
+      id="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal__overlay" id="modalOverlay"></div>
+      <div class="modal__box">
+        <button class="modal__close" id="modalClose" aria-label="Close">
+          ✕
+        </button>
+        <h2 class="modal__title" id="modalTitle">Place an Order 🍔</h2>
+        <p class="modal__subtitle">
+          Choose your favourite meal and we'll deliver it fast!
+        </p>
+        <div class="modal__form">
+          <input type="text" placeholder="Your Name" class="modal__input" />
+          <input
+            type="text"
+            placeholder="Delivery Address"
+            class="modal__input"
+          />
+          <select class="modal__input">
+            <option value="">Select a meal</option>
+            <option>Classic Burger & Fries</option>
+            <option>Chicken Wrap</option>
+            <option>Margherita Pizza</option>
+            <option>Caesar Salad</option>
+          </select>
+          <button class="btn btn--primary btn--lg modal__submit">
+            Confirm Order
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
